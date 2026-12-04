@@ -1,4 +1,4 @@
-# Person 1 – Report sections
+# Report sections
 
 ## 2. Introduction
 K-Means partitions N numerical points into K clusters by minimizing the sum of squared distances
