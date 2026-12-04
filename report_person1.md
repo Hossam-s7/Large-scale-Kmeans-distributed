@@ -22,7 +22,7 @@ every point belongs to exactly one chunk. Partial sums are always added in chunk
 modes perform the same floating-point operations in the same order and give identical results.
 The reported inertia is the one measured during the last assignment step.
 
-## Tests (Person 1)
+## Tests 
 | Test | Result |
 |---|---|
 | Final centers/inertia match sklearn KMeans (same init), 3 configs | Pass |
