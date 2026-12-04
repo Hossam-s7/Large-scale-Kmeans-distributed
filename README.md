@@ -32,7 +32,6 @@ compares the three modes with charts, and exports the results as CSV.
 ├── kmeans_core.py          # Shared K-Means maths (used by all modes)
 ├── sequential.py           # Sequential mode (reference result)
 ├── run_sequential_grid.py  # Sequential experiments -> sequential_results.csv
-├── test_person1.py         # Tests for the parts above
 ├── requirements.txt        # Python libraries
 ├── .gitignore
 └── README.md
